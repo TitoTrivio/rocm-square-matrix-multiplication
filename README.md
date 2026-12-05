@@ -1,4 +1,4 @@
-# ROCm 3x3 matrix multiplication
+# ROCm Square Matrix Multiplication
 
-A simple program that multiplies two 3x3 matrixes on the GPU with ROCm.
+A simple program that multiplies two square matrices on the GPU with ROCm.
 
