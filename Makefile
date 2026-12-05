@@ -1,6 +1,6 @@
 CC := hipcc
 
-TARGET := rocm-3x3-matrix-multiplication
+TARGET := rocm-square-matrix-multiplication
 
 BUILD_DIR := build
 BIN_DIR   := bin
